@@ -30,7 +30,7 @@ const Hero = () => {
               <span className="text-black">Build Your Dream</span>
               <br />
               <span className="gradient-text text-shadow">
-                Team With AI
+                Team With AI EDIT PART
               </span>
             </h1>
 
